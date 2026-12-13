@@ -1,0 +1,6 @@
+{
+  "name": "LacakNomor Indonesia",
+  "description": "Aplikasi pelacakan, validasi, dan analisis intelijen nomor telepon Indonesia (seluler HLR, kode area PSTN, operator, zona waktu, dan cek massal).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
